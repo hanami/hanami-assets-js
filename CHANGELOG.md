@@ -2,10 +2,11 @@
 
 All notable changes to this project will be documented in this file.
 
-The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
-and this project adheres to [Break Versioning](https://www.taoensso.com/break-versioning).
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project adheres to [Break Versioning](https://www.taoensso.com/break-versioning).
 
 ## [Unreleased]
+
+Version bump to match Hanami 3.1. No functional changes.
 
 ### Added
 
@@ -19,17 +20,17 @@ and this project adheres to [Break Versioning](https://www.taoensso.com/break-ve
 
 ### Security
 
-[Unreleased]: https://github.com/hanami/assets-js/compare/v3.1.0-rc.1...main
+[Unreleased]: https://github.com/hanami/hanami-assets-js/compare/v3.0.0...main
 
 ## [3.1.0-rc.1] - 2026-11-27
 
-No changes.
+Pre-release. No changes. See the [3.1.0-rc.1 CHANGELOG](https://github.com/hanami/hanami-assets-js/blob/v3.1.0-rc.1/CHANGELOG.md) for the notes as released.
 
 [3.1.0-rc.1]: https://github.com/hanami/hanami-assets-js/compare/v3.0.0...v3.1.0-rc.1
 
 ## [3.0.0] - 2026-06-30
 
-## Added
+### Added
 
 - Detect newly added entry points while in watch mode. (@timriley in #48)
 - Detect changes to static files while in watch mode. (@timriley in #46)
@@ -47,7 +48,7 @@ No changes.
 
 ## [3.0.0-rc.1] - 2026-06-16
 
-## Added
+### Added
 
 - Detect newly added entry points while in watch mode. (@timriley in #48)
 - Detect changes to static files while in watch mode. (@timriley in #46)
@@ -69,7 +70,7 @@ No changes.
 
 - Remove stray local development configs from published package. (@timriley in #43)
 
-[2.3.3]: https://github.com/hanami/assets-js/compare/v2.3.2...v2.3.3
+[2.3.3]: https://github.com/hanami/hanami-assets-js/compare/v2.3.2...v2.3.3
 
 ## [2.3.2] - 2026-04-18
 
@@ -77,23 +78,23 @@ No changes.
 
 - Bump glob dependency to `^13.0.6` to address deprecation warnings for glob v11 and earlier. (@timriley in #42)
 
-[2.3.2]: https://github.com/hanami/assets-js/compare/v2.3.1...v2.3.2
+[2.3.2]: https://github.com/hanami/hanami-assets-js/compare/v2.3.1...v2.3.2
 
 ## [2.3.1] - 2025-11-14
 
-[2.3.1]: https://github.com/hanami/assets-js/compare/v2.3.0...v2.3.1
+[2.3.1]: https://github.com/hanami/hanami-assets-js/compare/v2.3.0...v2.3.1
 
 ## [2.3.0] - 2025-11-12
 
-[2.3.0]: https://github.com/hanami/assets-js/compare/v2.3.0.beta2...v2.3.0
+[2.3.0]: https://github.com/hanami/hanami-assets-js/compare/v2.3.0.beta2...v2.3.0
 
 ## [2.3.0-beta.2] - 2025-10-03
 
-[2.3.0-beta.2]: https://github.com/hanami/assets-js/compare/v2.3.0.beta1...v2.3.0.beta2
+[2.3.0-beta.2]: https://github.com/hanami/hanami-assets-js/compare/v2.3.0.beta1...v2.3.0.beta2
 
 ## [2.3.0-beta.1] - 2025-10-03
 
-[2.3.0-beta.1]: https://github.com/hanami/assets-js/compare/v2.2.2...v2.3.0.beta1
+[2.3.0-beta.1]: https://github.com/hanami/hanami-assets-js/compare/v2.2.2...v2.3.0.beta1
 
 ## [2.2.2] - 2025-03-14
 
@@ -101,7 +102,7 @@ No changes.
 
 - Bump esbuild dependency to `^0.25.1`. This brings in [the security fix in 0.25.0](https://github.com/evanw/esbuild/releases/tag/v0.25.0) and allows Hanami projects to address the related security warnings. (@timriley in #35)
 
-[2.2.2]: https://github.com/hanami/assets-js/compare/v2.2.1...v2.2.2
+[2.2.2]: https://github.com/hanami/hanami-assets-js/compare/v2.2.1...v2.2.2
 
 ## 2.2.1 - 2024-11-12
 
